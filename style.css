@@ -1,0 +1,53 @@
+/* Project 01: semantic HTML5, Flexbox, CSS Grid and responsive design. */
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;background:#f5f7fb;color:#182235;line-height:1.6}
+.container{width:min(1100px,90%);margin:0 auto}
+.site-header{background:#101b31;color:#fff}
+.header-content{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.logo{color:#fff;text-decoration:none;font-size:25px;font-weight:700}
+.logo span{color:#69a2ff}
+.nav-list{display:flex;align-items:center;gap:25px;list-style:none}
+.nav-list a{color:#e6edfa;text-decoration:none;font-size:14px}
+.nav-list a:hover{color:#69a2ff}
+.hero{padding:78px 0;background:#eaf1ff}
+.hero-layout{display:grid;grid-template-columns:1.45fr .75fr;align-items:center;gap:55px}
+.section-label{color:#2868c7;font-size:12px;font-weight:700;letter-spacing:2px;margin-bottom:12px}
+.hero h1{font-size:clamp(34px,5vw,54px);line-height:1.15;margin-bottom:12px}
+.hero h1 span{color:#2868c7}
+.hero h2{font-size:20px;margin-bottom:15px}
+.intro{max-width:590px;color:#536176;margin-bottom:25px}
+.primary-link{display:inline-block;padding:11px 22px;background:#2868c7;color:#fff;text-decoration:none;border-radius:6px;font-weight:700}
+.primary-link:hover{background:#174f9f}
+.portrait-wrap{text-align:center}
+.portrait{display:block;width:min(270px,100%);aspect-ratio:1;object-fit:cover;object-position:center;margin:0 auto 12px;border:7px solid #fff;border-radius:50%;box-shadow:0 12px 32px rgba(28,55,95,.15)}
+.portrait-caption{color:#536176;font-size:13px;font-weight:600}
+.content-section{padding:68px 0}
+.section-title{font-size:32px;margin-bottom:24px}
+.about-layout{display:grid;grid-template-columns:1.2fr 1fr;gap:42px;color:#536176}
+.about-details{padding:20px;background:#fff;border:1px solid #e0e7f1;border-radius:9px}
+.about-details p+p{margin-top:13px}
+.about-details strong,.about-details span{display:block}
+.about-details strong{color:#182235;margin-bottom:2px}
+.skills-section{background:#eaf1ff}
+.section-intro{color:#536176;margin-top:-12px;margin-bottom:22px}
+.skills-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.skill-card{padding:21px;background:#fff;border:1px solid #dce5f3;border-radius:9px}
+.skill-card h3{color:#205db5;margin-bottom:7px}
+.skill-card p{color:#637087;font-size:14px}
+.project-card{padding:26px;background:#fff;border:1px solid #dce5f3;border-radius:10px;box-shadow:0 8px 24px rgba(28,55,95,.05)}
+.project-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;margin-bottom:14px}
+.project-kicker{color:#2868c7;font-size:11px;font-weight:700;letter-spacing:1.5px;margin-bottom:5px}
+.project-heading h3{font-size:21px}
+.project-number{color:#2868c7;font-size:22px;font-weight:700}
+.project-card>p,.project-card li{color:#536176}
+.project-card ul{margin:14px 0 18px 20px}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{padding:5px 11px;color:#205db5;background:#eaf1ff;border-radius:20px;font-size:12px;font-weight:700}
+.social-links{display:flex;flex-wrap:wrap;gap:12px}
+.social-links a{padding:10px 18px;color:#205db5;background:#fff;border:1px solid #dce5f3;border-radius:6px;text-decoration:none;font-weight:700}
+.social-links a:hover{color:#fff;background:#2868c7}
+.edit-note{margin-top:16px;color:#78859a;font-size:13px}
+.site-footer{padding:22px 0;background:#101b31;color:#dce5f3;text-align:center;font-size:13px}
+@media(max-width:800px){.hero-layout{grid-template-columns:1fr .7fr;gap:28px}.skills-grid{grid-template-columns:repeat(2,1fr)}.about-layout{grid-template-columns:1fr;gap:22px}}
+@media(max-width:600px){.header-content{padding:16px 0;flex-direction:column;gap:12px}.nav-list{justify-content:center;flex-wrap:wrap;gap:10px 17px}.nav-list a{font-size:13px}.hero{padding:52px 0}.hero-layout{grid-template-columns:1fr;text-align:center}.intro{margin-inline:auto}.portrait-wrap{grid-row:1}.portrait{width:205px}.content-section{padding:50px 0}.section-title{font-size:28px}.skills-grid{grid-template-columns:1fr}.project-card{padding:20px}}
